@@ -2,8 +2,8 @@ name: Learn 365 Web Security
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '30 23 * * *' # Runs daily at 5:00 AM which is 11:30 UTC
+  
+ # Runs daily at 5:00 AM which is 11:30 UTC
 
 jobs:
   process_queue:
