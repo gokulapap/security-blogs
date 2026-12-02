@@ -2,8 +2,8 @@ name: Learn 365 Cloud Security
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '30 23 * * 4-5' # Runs at 5:00 AM on Friday and Saturdays
+
+    #Runs at 5:00 AM on Friday and Saturdays
     
 jobs:
   process_queue:
